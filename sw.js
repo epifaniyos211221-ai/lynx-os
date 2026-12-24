@@ -1,23 +1,23 @@
 // Lynx OS Service Worker — Offline-First App Shell Caching
-const CACHE_NAME = 'lynx-os-v2';
+const CACHE_NAME = 'lynx-os-v3';
 const APP_SHELL = [
   './',
   './index.html',
   './manifest.json',
-  './css/styles.css',
-  './js/app.js',
-  './js/data.js',
-  './js/icons.js',
-  './js/storage.js',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-maskable-512.png',
-  './icons/apple-touch-icon.png',
-  './icons/favicon.png',
-  './icons/lynx-mark.png',
-  './assets/case-coffee.jpg',
-  './assets/case-retail.jpg',
-  './assets/case-hospitality.jpg',
+  './styles.css',
+  './app.js',
+  './data.js',
+  './icons.js',
+  './storage.js',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
+  './apple-touch-icon.png',
+  './favicon.png',
+  './lynx-mark.png',
+  './case-coffee.jpg',
+  './case-retail.jpg',
+  './case-hospitality.jpg',
 ];
 
 self.addEventListener('install', (event) => {
